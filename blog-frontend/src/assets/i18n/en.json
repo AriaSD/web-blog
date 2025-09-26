@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "My Blog"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "contacts": "Contacts",
+    "cookies": "Cookies",
+    "admin": "Admin",
+    "language": "Language"
+  },
+  "home": {
+    "headline": "Welcome to the blog",
+    "subtitle": "Stories, tutorials and news"
+  },
+  "about": {
+    "title": "About"
+  },
+  "blog": {
+    "title": "Articles",
+    "readMore": "Read more"
+  },
+  "article": {
+    "by": "by",
+    "published": "Published",
+    "updated": "Updated"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "fullName": "Full name",
+    "email": "Email",
+    "reason": "Reason",
+    "message": "Message",
+    "privacy": "I accept the privacy policy",
+    "privacyReadMore": "Read more",
+    "submit": "Send"
+  },
+  "cookies": {
+    "title": "Cookies"
+  },
+  "footer": {
+    "vat": "VAT",
+    "companyReg": "Company Reg.",
+    "copyright": "© {{year}} All rights reserved"
+  }
+}
