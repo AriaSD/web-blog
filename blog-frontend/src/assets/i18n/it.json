@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Il Mio Blog"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "blog": "Blog",
+    "contacts": "Contatti",
+    "cookies": "Cookie",
+    "admin": "Admin",
+    "language": "Lingua"
+  },
+  "home": {
+    "headline": "Benvenuto nel blog",
+    "subtitle": "Storie, tutorial e novità"
+  },
+  "about": {
+    "title": "Chi siamo"
+  },
+  "blog": {
+    "title": "Articoli",
+    "readMore": "Leggi di più"
+  },
+  "article": {
+    "by": "di",
+    "published": "Pubblicato",
+    "updated": "Aggiornato"
+  },
+  "contacts": {
+    "title": "Contatti",
+    "fullName": "Nome e cognome",
+    "email": "Email",
+    "reason": "Motivo",
+    "message": "Messaggio",
+    "privacy": "Accetto l'informativa privacy",
+    "privacyReadMore": "Approfondisci",
+    "submit": "Invia"
+  },
+  "cookies": {
+    "title": "Cookie"
+  },
+  "footer": {
+    "vat": "P.IVA",
+    "companyReg": "Iscr. Registro Imprese",
+    "copyright": "© {{year}} Tutti i diritti riservati"
+  }
+}

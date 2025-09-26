@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Mon Blog"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "blog": "Blog",
+    "contacts": "Contacts",
+    "cookies": "Cookies",
+    "admin": "Admin",
+    "language": "Langue"
+  },
+  "home": {
+    "headline": "Bienvenue sur le blog",
+    "subtitle": "Histoires, tutoriels et actualités"
+  },
+  "about": {
+    "title": "À propos"
+  },
+  "blog": {
+    "title": "Articles",
+    "readMore": "Lire la suite"
+  },
+  "article": {
+    "by": "par",
+    "published": "Publié",
+    "updated": "Mis à jour"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "fullName": "Nom et prénom",
+    "email": "Email",
+    "reason": "Motif",
+    "message": "Message",
+    "privacy": "J'accepte la politique de confidentialité",
+    "privacyReadMore": "En savoir plus",
+    "submit": "Envoyer"
+  },
+  "cookies": {
+    "title": "Cookies"
+  },
+  "footer": {
+    "vat": "TVA",
+    "companyReg": "Reg. Commerce",
+    "copyright": "© {{year}} Tous droits réservés"
+  }
+}
